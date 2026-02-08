@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class ejercicio14 {
 public static final String AMARILLO = "\u001B[33m";
-public staticfinal String RESET = "\u001B[0m";
+public static final String RESET = "\u001B[0m";
 
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);

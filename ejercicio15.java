@@ -17,11 +17,8 @@ if (numero > 0) {
     System.out.println("El numero es 0");
 }
 
-
 teclado.close();
 
 }
-
-
 
 }
