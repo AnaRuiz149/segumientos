@@ -32,6 +32,7 @@ public static void main(String[] args) {
             double SueldoTotal = SueldoBase + ComisionTotal;
             System.out.println("Su comisión es de: " + ComisionTotal);
             System.out.println("Total recibido en el mes: " + SueldoTotal);
+//Volver a guardar el commit en git, no aparece el commit de este ejercicio
 
 
 }
