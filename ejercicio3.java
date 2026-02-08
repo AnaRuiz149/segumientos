@@ -6,7 +6,7 @@ public class ejercicio3 {
     public static void main(String[] args) {
     
 Scanner teclado = new Scanner(System.in);
-System.out.println(BLUE + "SISTEMA PARA HALLAR EL PERIMETRO Y EL AREA DEE UN RECTANGULO" + RESET);
+System.out.println(BLUE + "SISTEMA PARA HALLAR EL PERIMETRO Y EL AREA DE UN RECTANGULO" + RESET);
 System.out.println("1. Hallar el perimetro");
 System.out.println("2. Hallar el area");
 int opcion = teclado.nextInt();
