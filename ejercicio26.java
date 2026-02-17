@@ -9,7 +9,7 @@ public static void main(String[] args) {
 
     System.out.println(AMARILLO + "SISTEMA DEL DIA DE LA SEMANA" + RESET);
 
-    System.out.println("Ingrese un numero del 1 al 7 (Teniendo en cuenta que 1 es Lunes y 7 es DOmingo");
+    System.out.println("Ingrese un numero del 1 al 7 (Teniendo en cuenta que 1 es Lunes y 7 es Domingo)");
 int dia = teclado.nextInt();
 
 switch (dia) {
