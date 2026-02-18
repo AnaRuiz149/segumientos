@@ -49,7 +49,7 @@ if (!acertado) {
 
     System.out.println("El numero era: " + numeroSecreto);
 }
-
+teclado.close();
 }
 
 

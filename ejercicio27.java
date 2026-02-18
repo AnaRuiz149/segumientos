@@ -23,7 +23,7 @@ int resultado = 1;
 
 System.out.println("El facorial del numero " + numero + " es: " + resultado);
 
-
+teclado.close();
 
 }
 

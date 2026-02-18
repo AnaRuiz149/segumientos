@@ -33,7 +33,7 @@ if (alumnos < 30) {
     System.out.println("Pago por cada alumno " + PagoAlumno + " euros");
     System.out.println("Pago a la compañia: " + PagoCompany + " euros ");
 
-
+teclado.close();
 }
 
 

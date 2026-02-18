@@ -25,7 +25,7 @@ if (exponente > 0) {
 }
  System.out.println("El resultado es: " + resultado);
 
-
+teclado.close();
 
 }
 

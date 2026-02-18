@@ -41,7 +41,7 @@ switch (mes) {
     System.out.println("Mes invalido");
         break;
 }
-
+teclado.close();
 
     }
 }

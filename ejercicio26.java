@@ -42,7 +42,7 @@ switch (dia) {
 System.out.println("Numero incorrecto");    
         break;
 }
-
+teclado.close();
 }
 
 

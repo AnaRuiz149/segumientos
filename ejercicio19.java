@@ -55,6 +55,6 @@ System.out.println(menor);
 
 
 
-
+teclado.close();
 }
 }

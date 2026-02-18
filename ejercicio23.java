@@ -41,19 +41,7 @@ System.out.println("El precio por kilo es de: " + PrecioFinal);
 System.out.println("La ganancia es de: " + ganancia);
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+teclado.close();
 
 
 }
