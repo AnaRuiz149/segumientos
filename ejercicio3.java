@@ -44,6 +44,6 @@ break;
 break;
 }
 
-
+teclado.close();
 }
 }

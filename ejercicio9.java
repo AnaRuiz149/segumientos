@@ -16,7 +16,7 @@ System.out.println("El total a pagar es: " + TotalCompra);
 System.out.println("El descuento es de: " + DescuentoCompra);
 
 //Algun cambio para que git detecte y pueda hacer el commit
-
+teclado.close();
 }
  
 }

@@ -75,6 +75,6 @@ multiplicacion = numero1*numero2;
         break;
 }
 
-
+teclado.close();
 }
 }

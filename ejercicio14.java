@@ -20,7 +20,7 @@ if (numero1 > numero2) {
     System.out.println("El primer numero no es mayor que el segundo");
     
 }
-
+teclado.close();
     }
 
 }

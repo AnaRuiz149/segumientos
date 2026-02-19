@@ -18,6 +18,6 @@ public static void main(String[] args) {
 double media = ((numero1+numero2+numero3)/3);
 
 System.out.println("La media de  los tres numero es: " + media);
-
+teclado.close();
 }
 }

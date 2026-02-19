@@ -28,7 +28,7 @@ public static void main(String[] args) {
 
 double CalificacionFinal = AporteParciales + AporteFinal  + AporteTrabajo;
 System.out.println("Su calificacion final es de: " + CalificacionFinal);
-
+teclado.close();
             
         }
 

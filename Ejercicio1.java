@@ -7,7 +7,7 @@ Scanner teclado = new Scanner(System.in);
 System.out.println("Hola! ¿Cual es tu nombre?");
 String nombre = teclado.nextLine();
 System.out.println("Hola " + nombre);
-
+teclado.close();
     }
 }
 

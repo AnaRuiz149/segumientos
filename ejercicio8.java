@@ -34,7 +34,7 @@ public static void main(String[] args) {
             System.out.println("Total recibido en el mes: " + SueldoTotal);
 //Volver a guardar el commit en git, no aparece el commit de este ejercicio
 
-
+teclado.close();
 }
 
 

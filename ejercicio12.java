@@ -22,6 +22,8 @@ A= B;
 B= temporalmente;
 System.out.println("Su nuevo valor de A es: " + A);
 System.out.println("Su nuevo valor de B es: " + B);
+
+teclado.close();
 }
 
 

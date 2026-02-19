@@ -17,7 +17,7 @@ if (numero % 2 == 0) {
 } else {
     System.out.println("El numero no es par");
 }
-    
+    teclado.close();
 }
 
 }

@@ -30,7 +30,7 @@ public static void main(String[] args) {
     } else{
         System.out.println("ERROR: usuario o contraseña incorrecto");
     }
-
+teclado.close();
 }
 
 
